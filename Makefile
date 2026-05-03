@@ -6,7 +6,7 @@
 #    By: aoneil <aoneil@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/04/14 00:16:14 by aoneil            #+#    #+#              #
-#    Updated: 2026/04/18 22:00:54 by aoneil           ###   ########.fr        #
+#    Updated: 2026/05/03 13:08:58 by aoneil           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -22,7 +22,7 @@ OBJ = $(SRC:.c=.o)
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(CC) $(CFLAGS) $(OBJ) $(LDFLAGS) -o $(NAME)
+	$(CC) $(OBJ) $(LDFLAGS) -o $(NAME)
 
 %.o: %.c philo.h
 	$(CC) $(CFLAGS) -c $< -o $@
